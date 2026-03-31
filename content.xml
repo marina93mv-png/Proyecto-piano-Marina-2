@@ -1,0 +1,1358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260331172837GJ1MYU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260331172837W4963O</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Mi práctica pianística consciente</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marina Martínez Vera</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Unidad didáctica para 1º de Enseñanzas Profesionales de Piano, donde el alumnado mejora la interpretación grabándose con el móvil, fomentando la autoevaluación y la competencia digital.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774970897823</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnerue0n-pmm7mj569</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0n-pmm7mj569</odePageId>
+      <odeBlockId>block-1774717383670-xjlckjsv5</odeBlockId>
+      <blockName>Mi práctica pianística consciente: desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0n-pmm7mj569</odePageId>
+          <odeBlockId>block-1774717383670-xjlckjsv5</odeBlockId>
+          <odeIdeviceId>idevice-1774717383668-rhy1cnlv3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>TÍTULO DEL PROYECTO</p>
+<p>Mi práctica pianística consciente: desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología.</p>
+<p><img src="{{context_path}}/content/resources/imagen (1).png" title="Mi práctica pianística consciente: desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología" width="716" height="397" alt="" /></p>
+<p>                                                            Imagen creada con Gemini.</p>
+<p><br /></p>
+<p>CENTRO DE INTERÉS O TEMÁTICA</p>
+<p>El desarrollo de la autonomía en el estudio del piano a través de la autoevaluación, la reflexión sobre la interpretación musical y el uso progresivo y responsable de herramientas digitales.</p>
+<p><br /></p>
+<p>CENTRO DE INTERÉS O TEMÁTICA</p>
+<p>El centro de interés se centra en el desarrollo la autonomía en el estudio del piano a través de la autoevaluación, la reflexión sobre la interpretación musical y el uso progresivo y responsable de herramientas digitales.</p>
+<p>Se pretende que el alumnado tome un papel activo en su aprendizaje, utilizando la tecnología como apoyo para escucharse, analizarse y mejorar su interpretación, favoreciendo una práctica instrumental más consciente, reflexiva y eficaz.</p>
+<p><br /></p>
+<p>NIVEL AL QUE VA DIRIGIDO</p>
+<p>Este proyecto está dirigido al alumnado de primer curso de Enseñanzas Profesionales de Música, de la especialidad de Piano.</p>
+<p>Esta propuesta se dirige a este nivel porque el alumnado ya posee una base técnica suficiente que le permite identificar errores y comenzar a reflexionar sobre su interpretación. Además, se encuentran en una etapa clave para desarrollar hábitos de estudio autónomo, siendo fundamental introducir estrategias de autoevaluación guiada que le ayude a mejorar su rendimiento instrumental.</p>
+<p><br /></p>
+<p>TEMPORALIZACIÓN APROXIMADA</p>
+<p>El alumnado tiene una sesión de clase semanal y se necesitarán un total de cuatro sesiones.</p>
+<ul>
+<li>Sesión 1: Introducción a la actividad, explicación del uso de la grabación como herramienta de aprendizaje y primera grabación.</li>
+<li>Sesión 2: Audición y análisis guiado de la grabación, identificando aspectos técnicos y expresivos.</li>
+<li>Sesión 3: Nueva interpretación aplicando mejoras y segunda grabación.</li>
+<li>Sesión 4: Comparación entre grabaciones, reflexión final y valoración del proceso.</li>
+</ul>
+<p>Entre sesiones, el alumnado desarrollará trabajo autónomo en casa, reforzando la práctica y aplicando las estrategias trabajadas.</p>
+<p><br /></p>
+<p>MATERIAS IMPLICADAS</p>
+<p>La materia implicada es Instrumento Principal (Piano). Además, de forma transversal se relaciona con contenidos de Lenguaje Musical, especialmente en lo referente a la escucha activa, el análisis auditivo y la comprensión de la interpretación musical.</p>
+<p>Esto permite integrar la práctica instrumental con la reflexión musical, favoreciendo un aprendizaje más completo y significativo.</p>
+<p><br /></p>
+<p>IDIOMA</p>
+<p>El idioma utilizado como lengua vehicular es el español, que facilita la comprensión de las explicaciones técnicas y musicales, así como la expresión de las reflexiones del alumnado durante el proceso de autoevaluación.</p>
+<p>Además, permite desarrollar la competencia comunicativa en contextos musicales, favoreciendo el diálogo con el docente y la toma de conciencia sobre el propio aprendizaje.</p>
+<p><br /></p>
+<p>DESCRIPCIÓN GENERAL DE LO QUE SE PRETENDE QUE EL ALUMNADO APRENDA O TRABAJE</p>
+<p>Los estudiantes desarrollarán su capacidad de estudio autónomo del piano mediante la grabación, análisis y mejora de su propia interpretación.</p>
+<p>A lo largo de esta situación de aprendizaje, el alumnado:</p>
+<ul>
+<li>Grabará fragmentos de su interpretación utilizando herramientas digitales.</li>
+<li>Aprenderá a identificar errores técnicos (digitación, ritmo, articulación y dinámica) y expresivos (fraseo).</li>
+<li>Utilizará rúbricas simples para llevar a cabo procesos de autoevaluación.</li>
+<li>Desarrollará estrategias para mejorar su práctica instrumental de manera autónoma.</li>
+<li>Reflexionará sobre su proceso de aprendizaje.</li>
+<li>Tomará conciencia del uso responsable de la tecnología, especialmente en relación con la grabación de datos personales.<br /></li>
+</ul>
+<p>El producto final consistirá en:</p>
+<ul>
+<li>Una interpretación final mejorada de la obra trabajada.</li>
+<li>La comparación entre una grabación inicial y otra final.</li>
+<li>Una breve reflexión sobre su proceso de aprendizaje.<br /></li>
+</ul>
+<p>JUSTIFICACIÓN<br />Este proyecto se fundamenta en las conclusiones extraídas de la reflexión previa sobre la integración de la tecnología en el aula.</p>
+<p>En primer lugar, se plantea una integración progresiva de la tecnología, ya que se ha identificado que el alumnado necesita una formación previa en competencia digital. Por ello, se utilizan herramientas simples (grabación de audio o vídeo) y se introducen de manera guiada.</p>
+<p>En segundo lugar, se tiene en cuenta la necesidad de anticipar problemas técnicos, incorporando:</p>
+<p>Pruebas previas de las herramientas digitales.<br />Uso de dispositivos accesibles para el alumnado (móvil o tablet).<br />Alternativas analógicas (escucha guiada sin grabación) en caso de fallo técnico.<br />Asimismo, se aborda explícitamente la autoevaluación, dado que se ha observado que el alumnado no siempre sabe cómo valorar su propio aprendizaje. Para ello:</p>
+<ul>
+<li>Se emplean rúbricas sencillas.</li>
+<li>Se guía al alumno/a en la reflexión sobre su interpretación.</li>
+</ul>
+<p>Se integra la autoevaluación como parte habitual del estudio instrumental.El proyecto también responde a la idea de que la tecnología debe estar al servicio del aprendizaje, utilizándose únicamente como herramienta para mejorar la escucha crítica y la interpretación, evitando que se convierta en un fin en sí misma.</p>
+<p>Por otro lado, se incorporan consideraciones éticas, especialmente en relación con:</p>
+<ul>
+<li>La solicitud de consentimiento para grabaciones.</li>
+<li>La explicación de para qué se utilizará la grabación.</li>
+<li>La creación de un entorno seguro y de confianza en el aula individual.</li>
+</ul>
+<p>Finalmente, esta propuesta permite mejorar la práctica docente al fomentar la reflexión, la planificación consciente y la adaptación metodológica, así como la posibilidad de compartir la experiencia con otros docentes y seguir evaluando la eficacia de las herramientas utilizadas.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/s_ST3hzMsVE?si=j59Bvg8sCFrjUtUu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774717383668-rhy1cnlv3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>TÍTULO DEL PROYECTO</p>\n<p>Mi práctica pianística consciente: desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología.</p>\n<p><img src=\"{{context_path}}/content/resources/imagen (1).png\" title=\"Mi práctica pianística consciente: desarrollo de la autonomía y la autoevaluación mediante el uso responsable de la tecnología\" width=\"716\" height=\"397\" alt=\"\" /></p>\n<p>                                                            Imagen creada con Gemini.</p>\n<p><br /></p>\n<p>CENTRO DE INTERÉS O TEMÁTICA</p>\n<p>El desarrollo de la autonomía en el estudio del piano a través de la autoevaluación, la reflexión sobre la interpretación musical y el uso progresivo y responsable de herramientas digitales.</p>\n<p><br /></p>\n<p>CENTRO DE INTERÉS O TEMÁTICA</p>\n<p>El centro de interés se centra en el desarrollo la autonomía en el estudio del piano a través de la autoevaluación, la reflexión sobre la interpretación musical y el uso progresivo y responsable de herramientas digitales.</p>\n<p>Se pretende que el alumnado tome un papel activo en su aprendizaje, utilizando la tecnología como apoyo para escucharse, analizarse y mejorar su interpretación, favoreciendo una práctica instrumental más consciente, reflexiva y eficaz.</p>\n<p><br /></p>\n<p>NIVEL AL QUE VA DIRIGIDO</p>\n<p>Este proyecto está dirigido al alumnado de primer curso de Enseñanzas Profesionales de Música, de la especialidad de Piano.</p>\n<p>Esta propuesta se dirige a este nivel porque el alumnado ya posee una base técnica suficiente que le permite identificar errores y comenzar a reflexionar sobre su interpretación. Además, se encuentran en una etapa clave para desarrollar hábitos de estudio autónomo, siendo fundamental introducir estrategias de autoevaluación guiada que le ayude a mejorar su rendimiento instrumental.</p>\n<p><br /></p>\n<p>TEMPORALIZACIÓN APROXIMADA</p>\n<p>El alumnado tiene una sesión de clase semanal y se necesitarán un total de cuatro sesiones.</p>\n<ul>\n<li>Sesión 1: Introducción a la actividad, explicación del uso de la grabación como herramienta de aprendizaje y primera grabación.</li>\n<li>Sesión 2: Audición y análisis guiado de la grabación, identificando aspectos técnicos y expresivos.</li>\n<li>Sesión 3: Nueva interpretación aplicando mejoras y segunda grabación.</li>\n<li>Sesión 4: Comparación entre grabaciones, reflexión final y valoración del proceso.</li>\n</ul>\n<p>Entre sesiones, el alumnado desarrollará trabajo autónomo en casa, reforzando la práctica y aplicando las estrategias trabajadas.</p>\n<p><br /></p>\n<p>MATERIAS IMPLICADAS</p>\n<p>La materia implicada es Instrumento Principal (Piano). Además, de forma transversal se relaciona con contenidos de Lenguaje Musical, especialmente en lo referente a la escucha activa, el análisis auditivo y la comprensión de la interpretación musical.</p>\n<p>Esto permite integrar la práctica instrumental con la reflexión musical, favoreciendo un aprendizaje más completo y significativo.</p>\n<p><br /></p>\n<p>IDIOMA</p>\n<p>El idioma utilizado como lengua vehicular es el español, que facilita la comprensión de las explicaciones técnicas y musicales, así como la expresión de las reflexiones del alumnado durante el proceso de autoevaluación.</p>\n<p>Además, permite desarrollar la competencia comunicativa en contextos musicales, favoreciendo el diálogo con el docente y la toma de conciencia sobre el propio aprendizaje.</p>\n<p><br /></p>\n<p>DESCRIPCIÓN GENERAL DE LO QUE SE PRETENDE QUE EL ALUMNADO APRENDA O TRABAJE</p>\n<p>Los estudiantes desarrollarán su capacidad de estudio autónomo del piano mediante la grabación, análisis y mejora de su propia interpretación.</p>\n<p>A lo largo de esta situación de aprendizaje, el alumnado:</p>\n<ul>\n<li>Grabará fragmentos de su interpretación utilizando herramientas digitales.</li>\n<li>Aprenderá a identificar errores técnicos (digitación, ritmo, articulación y dinámica) y expresivos (fraseo).</li>\n<li>Utilizará rúbricas simples para llevar a cabo procesos de autoevaluación.</li>\n<li>Desarrollará estrategias para mejorar su práctica instrumental de manera autónoma.</li>\n<li>Reflexionará sobre su proceso de aprendizaje.</li>\n<li>Tomará conciencia del uso responsable de la tecnología, especialmente en relación con la grabación de datos personales.<br /></li>\n</ul>\n<p>El producto final consistirá en:</p>\n<ul>\n<li>Una interpretación final mejorada de la obra trabajada.</li>\n<li>La comparación entre una grabación inicial y otra final.</li>\n<li>Una breve reflexión sobre su proceso de aprendizaje.<br /></li>\n</ul>\n<p>JUSTIFICACIÓN<br />Este proyecto se fundamenta en las conclusiones extraídas de la reflexión previa sobre la integración de la tecnología en el aula.</p>\n<p>En primer lugar, se plantea una integración progresiva de la tecnología, ya que se ha identificado que el alumnado necesita una formación previa en competencia digital. Por ello, se utilizan herramientas simples (grabación de audio o vídeo) y se introducen de manera guiada.</p>\n<p>En segundo lugar, se tiene en cuenta la necesidad de anticipar problemas técnicos, incorporando:</p>\n<p>Pruebas previas de las herramientas digitales.<br />Uso de dispositivos accesibles para el alumnado (móvil o tablet).<br />Alternativas analógicas (escucha guiada sin grabación) en caso de fallo técnico.<br />Asimismo, se aborda explícitamente la autoevaluación, dado que se ha observado que el alumnado no siempre sabe cómo valorar su propio aprendizaje. Para ello:</p>\n<ul>\n<li>Se emplean rúbricas sencillas.</li>\n<li>Se guía al alumno/a en la reflexión sobre su interpretación.</li>\n</ul>\n<p>Se integra la autoevaluación como parte habitual del estudio instrumental.El proyecto también responde a la idea de que la tecnología debe estar al servicio del aprendizaje, utilizándose únicamente como herramienta para mejorar la escucha crítica y la interpretación, evitando que se convierta en un fin en sí misma.</p>\n<p>Por otro lado, se incorporan consideraciones éticas, especialmente en relación con:</p>\n<ul>\n<li>La solicitud de consentimiento para grabaciones.</li>\n<li>La explicación de para qué se utilizará la grabación.</li>\n<li>La creación de un entorno seguro y de confianza en el aula individual.</li>\n</ul>\n<p>Finalmente, esta propuesta permite mejorar la práctica docente al fomentar la reflexión, la planificación consciente y la adaptación metodológica, así como la posibilidad de compartir la experiencia con otros docentes y seguir evaluando la eficacia de las herramientas utilizadas.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/s_ST3hzMsVE?si=j59Bvg8sCFrjUtUu\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0r-sxzmx8dh6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Información sobre protección de datos personales y garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información sobre protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información sobre protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Información sobre protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0r-sxzmx8dh6</odePageId>
+      <odeBlockId>block-1774718369092-6567diop2</odeBlockId>
+      <blockName>Seguridad digital y derechos del alumnado</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0r-sxzmx8dh6</odePageId>
+          <odeBlockId>block-1774718369092-6567diop2</odeBlockId>
+          <odeIdeviceId>idevice-1774718369089-90wd8yteg</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1774718369089-90wd8yteg" title="Seguridad digital y derechos del alumnado" href="{{context_path}}/content/resources/Seguridad Digital y Derechos del Alumnado.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Seguridad Digital y Derechos del Alumnado.jpg" height="128" width="128" title="Seguridad digital y derechos del alumnado" alt="Seguridad digital y derechos del alumnado" titlelink="Documento creado por la autora con Canva" author="Marina Martínez Vera" authorlink="" license="CC0" licenselink="http://creativecommons.org/publicdomain/zero/1.0/deed"/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774718369089-90wd8yteg","img_0":{"img":"{{context_path}}/content/resources/Seguridad Digital y Derechos del Alumnado.jpg","thumbnail":"{{context_path}}/content/resources/Seguridad Digital y Derechos del Alumnado.jpg","title":"Seguridad digital y derechos del alumnado","linktitle":"Documento creado por la autora con Canva","author":"Marina Martínez Vera","linkauthor":"","license":"CC0"}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0s-vdqnsjpql</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final que debe elaborar el alumnado</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final que debe elaborar el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final que debe elaborar el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0s-vdqnsjpql</odePageId>
+      <odeBlockId>block-1774718990305-0ohwlj2vd</odeBlockId>
+      <blockName>¿Qué producto final se espera?</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0s-vdqnsjpql</odePageId>
+          <odeBlockId>block-1774718990305-0ohwlj2vd</odeBlockId>
+          <odeIdeviceId>idevice-1774718990303-krl0m1ec1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para el desarrollo del producto final en la SdA/Proyecto, propongo utilizar la herramienta Canva. La elección de Canva se justifica por varias razones:</p>
+<ul>
+<li>Versatilidad de la herramienta: Canva permite diseñar presentaciones, pósteres, infografías, vídeos y otros materiales visuales, lo que facilita a los estudiantes crear un producto final atractivo y profesional sin necesidad de conocimientos avanzados de diseño.</li>
+<li>Contexto y disponibilidad: Es accesible desde cualquier ordenador o dispositivo móvil con conexión a internet y ofrece una versión gratuita suficiente para el alumnado.</li>
+<li>Edad y competencia digital: Los estudiantes cuentan con competencias digitales básicas y Canva tiene una interfaz intuitiva y sencilla de manejar, lo que permite que se concentren en el contenido más que en la herramienta.</li>
+<li>Accesibilidad: Canva incluye opciones de lectura y visualización adaptadas, plantillas predefinidas y elementos multimedia, fomentando un aprendizaje inclusivo.</li>
+</ul>
+<p>El objetivo de su uso es que el alumnado desarrolle una presentación multimedia que sintetice los contenidos del proyecto, fomentando la creatividad, la colaboración y el aprendizaje autónomo.<br /> <br /> <br /> <br /> <br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774718990303-krl0m1ec1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para el desarrollo del producto final en la SdA/Proyecto, propongo utilizar la herramienta Canva. La elección de Canva se justifica por varias razones:</p>\n<ul>\n<li>Versatilidad de la herramienta: Canva permite diseñar presentaciones, pósteres, infografías, vídeos y otros materiales visuales, lo que facilita a los estudiantes crear un producto final atractivo y profesional sin necesidad de conocimientos avanzados de diseño.</li>\n<li>Contexto y disponibilidad: Es accesible desde cualquier ordenador o dispositivo móvil con conexión a internet y ofrece una versión gratuita suficiente para el alumnado.</li>\n<li>Edad y competencia digital: Los estudiantes cuentan con competencias digitales básicas y Canva tiene una interfaz intuitiva y sencilla de manejar, lo que permite que se concentren en el contenido más que en la herramienta.</li>\n<li>Accesibilidad: Canva incluye opciones de lectura y visualización adaptadas, plantillas predefinidas y elementos multimedia, fomentando un aprendizaje inclusivo.</li>\n</ul>\n<p>El objetivo de su uso es que el alumnado desarrolle una presentación multimedia que sintetice los contenidos del proyecto, fomentando la creatividad, la colaboración y el aprendizaje autónomo.<br /> <br /> <br /> <br /> <br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0t-g1fu1290l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0t-g1fu1290l</odePageId>
+      <odeBlockId>block-1774719166394-htl3qzqsz</odeBlockId>
+      <blockName>Padlet y Symbaloo</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0t-g1fu1290l</odePageId>
+          <odeBlockId>block-1774719166394-htl3qzqsz</odeBlockId>
+          <odeIdeviceId>idevice-1774719166390-q92m72ghg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación, comparto dos curaciones de contenidos realizadas con herramientas diferentes, siguiendo el proceso de selección, filtrado, organización y distribución de información:</p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Para el alumnado (Padlet):<a href="https://padlet.com/mmarver911/grabaci-n-tocando-el-piano-cyplqkdhptxe431o" title="">https://padlet.com/mmarver911/grabaci-n-tocando-el-piano-cyplqkdhptxe431o</a></li>
+</ul>
+</li>
+</ul>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/cyplqkdhptxe431o" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+<p><br /></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Para el docente (Symbaloo):<a href="https://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A==">https://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A==</a> </li>
+</ul>
+</li>
+</ul>
+<p><a href="ttps://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A== " target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-30 a las 19.28.44.png" width="1440" height="846" alt="Symbaloo" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774719166390-q92m72ghg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación, comparto dos curaciones de contenidos realizadas con herramientas diferentes, siguiendo el proceso de selección, filtrado, organización y distribución de información:</p>\n<ul>\n<li style=\"list-style-type: none;\">\n<ul>\n<li>Para el alumnado (Padlet):<a href=\"https://padlet.com/mmarver911/grabaci-n-tocando-el-piano-cyplqkdhptxe431o\" title=\"\">https://padlet.com/mmarver911/grabaci-n-tocando-el-piano-cyplqkdhptxe431o</a></li>\n</ul>\n</li>\n</ul>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/cyplqkdhptxe431o\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n<p><br /></p>\n<ul>\n<li style=\"list-style-type: none;\">\n<ul>\n<li>Para el docente (Symbaloo):<a href=\"https://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A==\">https://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A==</a> </li>\n</ul>\n</li>\n</ul>\n<p><a href=\"ttps://www.symbaloo.com/shared/AAAABinDKZUAA42ADtCX6A== \" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-30 a las 19.28.44.png\" width=\"1440\" height=\"846\" alt=\"Symbaloo\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0u-6q3xywmq4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal de actividades y tareas del proyecto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades y tareas del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades y tareas del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0u-6q3xywmq4</odePageId>
+      <odeBlockId>block-1774719355342-8izatu7tx</odeBlockId>
+      <blockName>Grabamos con el móvil la interpretación pianística</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0u-6q3xywmq4</odePageId>
+          <odeBlockId>block-1774719355342-8izatu7tx</odeBlockId>
+          <odeIdeviceId>idevice-1774719355340-ix9b43su6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1774719355340-ix9b43su6" title="Grabamos con el móvil la interpretación pianística" href="{{context_path}}/content/resources/Sesión 1.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Sesión 1.jpg" height="128" width="128" title="Grabamos con el móvil la interpretación pianística" alt="Grabamos con el móvil la interpretación pianística" titlelink="Herramienta utilizada: Canva" author="Marina Martínez Vera" authorlink="" license="CC0" licenselink="http://creativecommons.org/publicdomain/zero/1.0/deed"/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774719355340-ix9b43su6","img_0":{"img":"{{context_path}}/content/resources/Sesión 1.jpg","thumbnail":"{{context_path}}/content/resources/Sesión 1.jpg","title":"Grabamos con el móvil la interpretación pianística","linktitle":"Herramienta utilizada: Canva","author":"Marina Martínez Vera","linkauthor":"","license":"CC0"}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0v-dly5y0smq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0v-dly5y0smq</odePageId>
+      <odeBlockId>block-1774893262601-4ii777jy1</odeBlockId>
+      <blockName>Introducción de los criterios de evaluación</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0v-dly5y0smq</odePageId>
+          <odeBlockId>block-1774893262601-4ii777jy1</odeBlockId>
+          <odeIdeviceId>idevice-1774893262598-cwobo8syx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los criterios de evaluación son los referentes que permiten valorar el aprendizaje del alumnado según los objetivos establecidos. Sirven para medir conocimientos, habilidades y actitudes, garantizando una evaluación objetiva y orientando el proceso de enseñanza-aprendizaje.</p>
+<p>A continuación, se pueden ver los criterios de evaluación del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774893262598-cwobo8syx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los criterios de evaluación son los referentes que permiten valorar el aprendizaje del alumnado según los objetivos establecidos. Sirven para medir conocimientos, habilidades y actitudes, garantizando una evaluación objetiva y orientando el proceso de enseñanza-aprendizaje.</p>\n<p>A continuación, se pueden ver los criterios de evaluación del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnerue0v-dly5y0smq</odePageId>
+      <odeBlockId>block-1774893108732-yrq51iihq</odeBlockId>
+      <blockName>¿Qué evaluamos?</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0v-dly5y0smq</odePageId>
+          <odeBlockId>block-1774893108732-yrq51iihq</odeBlockId>
+          <odeIdeviceId>idevice-1774893108730-px29aspam</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><embed width="100%" height="300" src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf" type="application/pdf"></embed></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774893108730-px29aspam","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"300\" src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf\" type=\"application/pdf\"></embed></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0v-tz9txbata</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0v-tz9txbata</odePageId>
+      <odeBlockId>block-1774720486676-ckf4zrktw</odeBlockId>
+      <blockName>¿Cómo evaluamos?</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0v-tz9txbata</odePageId>
+          <odeBlockId>block-1774720486676-ckf4zrktw</odeBlockId>
+          <odeIdeviceId>idevice-1774720486675-ug3bvmj6q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este Proyecto el alumnado utilizará el teléfono móvil como herramienta para grabar, analizar y mejorar su interpretación pianística. La evaluación se concibe como un proceso continuo, formativo y competencial, basado en la triangulación de datos, combinando diferentes instrumentos digitales para obtener una visión completa y objetiva del aprendizaje.</p>
+<p>Se emplearán herramientas como Canva, Google Docs, Google Classroom, Symbaloo, BandLab y aplicaciones de grabación, lo que permite recoger, analizar y almacenar datos de forma sistemática.</p>
+<p>Los instrumentos de evaluación utilizados serán:</p>
+<ul>
+<li>Rúbrica analítica de interpretación pianística. Se utilizará para evaluar las grabaciones inicial y final del alumnado. Se aplicará en la primera sesión (evaluación diagnóstica) y en la tercera sesión (evaluación formativa y sumativa).</li>
+</ul>
+<p>Este instrumento evalúa:</p>
+<ul style="list-style-type: circle;">
+<li>Corrección postural y economía gestual.</li>
+<li>Dominio técnico y musical.</li>
+<li>Dinámica y calidad del sonido.</li>
+</ul>
+<table border="1" style="width: 100.178%;">
+<tbody>
+<tr>
+<td style="width: 19.8914%;">CRITERIO</td>
+<td style="width: 19.8914%;">NIVEL 1 (0-4)</td>
+<td style="width: 19.8914%;">NIVEL 2 (5-6)</td>
+<td style="width: 19.8914%;">NIVEL 3 (7-8)</td>
+<td style="width: 19.9025%;">NIVEL 4 (9-10)</td>
+</tr>
+<tr>
+<td style="width: 19.8914%;">Postura</td>
+<td style="width: 19.8914%;">Incorrecta</td>
+<td style="width: 19.8914%;">Mejorable</td>
+<td style="width: 19.8914%;">Adecuada</td>
+<td style="width: 19.9025%;">Excelente</td>
+</tr>
+<tr>
+<td style="width: 19.8914%;">Técnica</td>
+<td style="width: 19.8914%;">Errores frecuentes</td>
+<td style="width: 19.8914%;">Algunos errores</td>
+<td style="width: 19.8914%;">Control aceptable</td>
+<td style="width: 19.9025%;">Precisión total</td>
+</tr>
+<tr>
+<td style="width: 19.8914%;">Musicalidad</td>
+<td style="width: 19.8914%;">Sin expresión</td>
+<td style="width: 19.8914%;">Poca expresividad</td>
+<td style="width: 19.8914%;">Expresivo</td>
+<td style="width: 19.9025%;">Muy expresivo</td>
+</tr>
+<tr>
+<td style="width: 19.8914%;">Dinámica</td>
+<td style="width: 19.8914%;">Ausente</td>
+<td style="width: 19.8914%;">Limitada</td>
+<td style="width: 19.8914%;">Variada</td>
+<td style="width: 19.9025%;">Muy rica</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>La recogida de datos se registrará en una hoja de cálculo en Google Sheets, lo que permitirá comparar los resultados entre la grabación inicial y final y analizar la evolución del alumnado.</p>
+<p>Asimismo, se tendrán en cuenta variables como el nerviosismo o la dificultad de la obra mediante observación cualitativa. Se permitirá repetir la grabación para mejorar la fiabilidad de los resultados.</p>
+<p>El uso de estos datos permitirá detectar el nivel inicial, ajustar la enseñanza y ofrecer un feedback personalizado y significativo.</p>
+<ul>
+<li>Cuadro de evaluación. Se trata de un instrumento visual en el que el alumnado valora su propio desempeño. Se utilizará en la sesión 2, tras el análisis de la grabación, y en la sesión 4, como parte de la reflexión final.</li>
+</ul>
+<p>Este instrumento evalúa:</p>
+<ul style="list-style-type: circle;">
+<li>Autocrítica.</li>
+<li>Sensibilidad auditiva.</li>
+<li>Percepción del progreso.</li>
+</ul>
+<p>Además, incluye indicadores como:</p>
+<ul style="list-style-type: circle;">
+<li>Postura.</li>
+<li>Técnica.</li>
+<li>Dinámica.</li>
+<li>Expresión.</li>
+<li>Concentración.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/Target diagram.png" width="1440" height="810" alt="" /></p>
+<p>                                                  Cuadro elaborado por Marina Martínez Vera en Canva.</p>
+<p>La recogida de datos se realiza en formato digital (Canva) y se recopila a través de Google Classroom.</p>
+<p>Se tendrá en cuenta la posible subjetividad del alumnado, que será contrastada con la rúbrica del docente. Se analizarán las diferencias entre la percepción del alumnado y la evaluación docente, favoreciendo una mayor conciencia del propio aprendizaje.</p>
+<p>El uso de estos datos fomenta la metacognición, ayuda a detectar desajustes en la autopercepción y promueve la autonomía del alumnado.</p>
+<ul>
+<li>Cuestionario de reflexión final. Consiste en un cuestionario elaborado en Google Forms sobre el proceso de aprendizaje. Se aplicará en la sesión 4, al finalizar el proyecto.</li>
+</ul>
+<p>Este instrumento evalúa:</p>
+<ul style="list-style-type: circle;">
+<li>Autocrítica.</li>
+<li>Resolución de problemas.</li>
+<li>Uso de la tecnología.</li>
+<li>Proceso de mejora.</li>
+</ul>
+<p>Enlace:</p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSckZYTBEqw3zgnE_Sz8__gV8QrlEAX-vXx2UvSaRa6R7ARQwQ/viewform?pli=1" title="">https://docs.google.com/forms/d/e/1FAIpQLSckZYTBEqw3zgnE_Sz8__gV8QrlEAX-vXx2UvSaRa6R7ARQwQ/viewform?pli=1</a></p>
+<p>La recogida de datos se realiza automáticamente mediante Google Forms y se exportará a una hoja de cálculo para su análisis.</p>
+<p>Se llevará a cabo un análisis cualitativo de las respuestas abiertas, así como la identificación de patrones comunes en las respuestas del alumnado.</p>
+<p>El uso de estos datos permitirá mejorar futuras propuestas didácticas, evaluar la eficacia del uso de la tecnología y detectar necesidades específicas del alumnado.</p>
+<p>En conclusión, en esta propuesta se combinan tres fuentes de evaluación:</p>
+<ul>
+<li>Evaluación docente (rúbrica).</li>
+<li>Autoevaluación del alumnado (cuadro de autoevaluación).</li>
+<li>Reflexión final (cuestionario).</li>
+</ul>
+<p>Esta triangulación de instrumentos permite contrastar resultados y aumentar la validez y fiabilidad de la evaluación, ofreciendo una visión más completa del proceso deaprendizaje.</p>
+<p>Además, estos instrumentos no solo evalúan el resultado final, sino también el desarrollo competencial del alumnado, especialmente en relación con la competencia digital y la competencia de aprender a aprender.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774720486675-ug3bvmj6q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este Proyecto el alumnado utilizará el teléfono móvil como herramienta para grabar, analizar y mejorar su interpretación pianística. La evaluación se concibe como un proceso continuo, formativo y competencial, basado en la triangulación de datos, combinando diferentes instrumentos digitales para obtener una visión completa y objetiva del aprendizaje.</p>\n<p>Se emplearán herramientas como Canva, Google Docs, Google Classroom, Symbaloo, BandLab y aplicaciones de grabación, lo que permite recoger, analizar y almacenar datos de forma sistemática.</p>\n<p>Los instrumentos de evaluación utilizados serán:</p>\n<ul>\n<li>Rúbrica analítica de interpretación pianística. Se utilizará para evaluar las grabaciones inicial y final del alumnado. Se aplicará en la primera sesión (evaluación diagnóstica) y en la tercera sesión (evaluación formativa y sumativa).</li>\n</ul>\n<p>Este instrumento evalúa:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Corrección postural y economía gestual.</li>\n<li>Dominio técnico y musical.</li>\n<li>Dinámica y calidad del sonido.</li>\n</ul>\n<table border=\"1\" style=\"width: 100.178%;\">\n<tbody>\n<tr>\n<td style=\"width: 19.8914%;\">CRITERIO</td>\n<td style=\"width: 19.8914%;\">NIVEL 1 (0-4)</td>\n<td style=\"width: 19.8914%;\">NIVEL 2 (5-6)</td>\n<td style=\"width: 19.8914%;\">NIVEL 3 (7-8)</td>\n<td style=\"width: 19.9025%;\">NIVEL 4 (9-10)</td>\n</tr>\n<tr>\n<td style=\"width: 19.8914%;\">Postura</td>\n<td style=\"width: 19.8914%;\">Incorrecta</td>\n<td style=\"width: 19.8914%;\">Mejorable</td>\n<td style=\"width: 19.8914%;\">Adecuada</td>\n<td style=\"width: 19.9025%;\">Excelente</td>\n</tr>\n<tr>\n<td style=\"width: 19.8914%;\">Técnica</td>\n<td style=\"width: 19.8914%;\">Errores frecuentes</td>\n<td style=\"width: 19.8914%;\">Algunos errores</td>\n<td style=\"width: 19.8914%;\">Control aceptable</td>\n<td style=\"width: 19.9025%;\">Precisión total</td>\n</tr>\n<tr>\n<td style=\"width: 19.8914%;\">Musicalidad</td>\n<td style=\"width: 19.8914%;\">Sin expresión</td>\n<td style=\"width: 19.8914%;\">Poca expresividad</td>\n<td style=\"width: 19.8914%;\">Expresivo</td>\n<td style=\"width: 19.9025%;\">Muy expresivo</td>\n</tr>\n<tr>\n<td style=\"width: 19.8914%;\">Dinámica</td>\n<td style=\"width: 19.8914%;\">Ausente</td>\n<td style=\"width: 19.8914%;\">Limitada</td>\n<td style=\"width: 19.8914%;\">Variada</td>\n<td style=\"width: 19.9025%;\">Muy rica</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>La recogida de datos se registrará en una hoja de cálculo en Google Sheets, lo que permitirá comparar los resultados entre la grabación inicial y final y analizar la evolución del alumnado.</p>\n<p>Asimismo, se tendrán en cuenta variables como el nerviosismo o la dificultad de la obra mediante observación cualitativa. Se permitirá repetir la grabación para mejorar la fiabilidad de los resultados.</p>\n<p>El uso de estos datos permitirá detectar el nivel inicial, ajustar la enseñanza y ofrecer un feedback personalizado y significativo.</p>\n<ul>\n<li>Cuadro de evaluación. Se trata de un instrumento visual en el que el alumnado valora su propio desempeño. Se utilizará en la sesión 2, tras el análisis de la grabación, y en la sesión 4, como parte de la reflexión final.</li>\n</ul>\n<p>Este instrumento evalúa:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Autocrítica.</li>\n<li>Sensibilidad auditiva.</li>\n<li>Percepción del progreso.</li>\n</ul>\n<p>Además, incluye indicadores como:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Postura.</li>\n<li>Técnica.</li>\n<li>Dinámica.</li>\n<li>Expresión.</li>\n<li>Concentración.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/Target diagram.png\" width=\"1440\" height=\"810\" alt=\"\" /></p>\n<p>                                                  Cuadro elaborado por Marina Martínez Vera en Canva.</p>\n<p>La recogida de datos se realiza en formato digital (Canva) y se recopila a través de Google Classroom.</p>\n<p>Se tendrá en cuenta la posible subjetividad del alumnado, que será contrastada con la rúbrica del docente. Se analizarán las diferencias entre la percepción del alumnado y la evaluación docente, favoreciendo una mayor conciencia del propio aprendizaje.</p>\n<p>El uso de estos datos fomenta la metacognición, ayuda a detectar desajustes en la autopercepción y promueve la autonomía del alumnado.</p>\n<ul>\n<li>Cuestionario de reflexión final. Consiste en un cuestionario elaborado en Google Forms sobre el proceso de aprendizaje. Se aplicará en la sesión 4, al finalizar el proyecto.</li>\n</ul>\n<p>Este instrumento evalúa:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Autocrítica.</li>\n<li>Resolución de problemas.</li>\n<li>Uso de la tecnología.</li>\n<li>Proceso de mejora.</li>\n</ul>\n<p>Enlace:</p>\n<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSckZYTBEqw3zgnE_Sz8__gV8QrlEAX-vXx2UvSaRa6R7ARQwQ/viewform?pli=1\" title=\"\">https://docs.google.com/forms/d/e/1FAIpQLSckZYTBEqw3zgnE_Sz8__gV8QrlEAX-vXx2UvSaRa6R7ARQwQ/viewform?pli=1</a></p>\n<p>La recogida de datos se realiza automáticamente mediante Google Forms y se exportará a una hoja de cálculo para su análisis.</p>\n<p>Se llevará a cabo un análisis cualitativo de las respuestas abiertas, así como la identificación de patrones comunes en las respuestas del alumnado.</p>\n<p>El uso de estos datos permitirá mejorar futuras propuestas didácticas, evaluar la eficacia del uso de la tecnología y detectar necesidades específicas del alumnado.</p>\n<p>En conclusión, en esta propuesta se combinan tres fuentes de evaluación:</p>\n<ul>\n<li>Evaluación docente (rúbrica).</li>\n<li>Autoevaluación del alumnado (cuadro de autoevaluación).</li>\n<li>Reflexión final (cuestionario).</li>\n</ul>\n<p>Esta triangulación de instrumentos permite contrastar resultados y aumentar la validez y fiabilidad de la evaluación, ofreciendo una visión más completa del proceso deaprendizaje.</p>\n<p>Además, estos instrumentos no solo evalúan el resultado final, sino también el desarrollo competencial del alumnado, especialmente en relación con la competencia digital y la competencia de aprender a aprender.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0w-vf7umjyys</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0w-vf7umjyys</odePageId>
+      <odeBlockId>block-1774894496252-irop6ytxl</odeBlockId>
+      <blockName>Relación tareas con criterios de evaluación</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0w-vf7umjyys</odePageId>
+          <odeBlockId>block-1774894496252-irop6ytxl</odeBlockId>
+          <odeIdeviceId>idevice-1774894496250-9ovk06ahs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><embed width="100%" height="300" src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf" type="application/pdf"></embed></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774894496250-9ovk06ahs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"300\" src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf\" type=\"application/pdf\"></embed></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnerue0w-vf7umjyys</odePageId>
+      <odeBlockId>block-1774723106769-j9wjjwwse</odeBlockId>
+      <blockName>Competencias específicas y observaciones y recomendaciones para el profesorado</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0w-vf7umjyys</odePageId>
+          <odeBlockId>block-1774723106769-j9wjjwwse</odeBlockId>
+          <odeIdeviceId>idevice-1774723106767-yma1kp2mp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>COMPETENCIAS ESPECÍFICAS</strong><br /></p>
+<ul>
+<li>Competencia digital: Uso del móvil y aplicaciones musicales para registrar, analizar y mejorar la interpretación.</li>
+<li>Competencia musical: Desarrollo del control técnico, expresivo y postural en la interpretación pianística.</li>
+<li>Competencia de aprendizaje autónomo: Capacidad de autoevaluación, reflexión crítica y mejora progresiva de la interpretación.</li>
+<li>Competencia de comunicación: Capacidad para expresar ideas y reflexiones sobre la propia interpretación y el proceso de aprendizaje.</li>
+<li>Competencia social y ciudadana: Responsabilidad en el uso de la tecnología y respeto por los derechos de autor.</li>
+</ul>
+<p><strong>OBSERVACIONES Y RECOMENDACIONES PARA EL PROFESORADO</strong><br /></p>
+<ul>
+<li>Se recomienda que el alumnado realice varias grabaciones para observar progresos y comparar interpretaciones.</li>
+<li>Se sugiere fomentar retroalimentación entre pares y autoevaluación guiada para que el alumnado desarrolle habilidades críticas.</li>
+<li>Adaptar los tiempos de las sesiones según el nivel de los estudiantes o la extensión de las obras a grabar.</li>
+<li>Supervisar el uso responsable del móvil y garantizar que se respeten los derechos de autor de partituras o acompañamientos musicales.</li>
+<li>Proporcionar pautas claras sobre cómo analizar la postura, técnica y musicalidad durante las autoevaluaciones.</li>
+<li>Los docentes pueden complementar la guía con ejemplos de grabaciones, rúbricas o enlaces a tutoriales de apps recomendadas para la actividad.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774723106767-yma1kp2mp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>COMPETENCIAS ESPECÍFICAS</strong><br /></p>\n<ul>\n<li>Competencia digital: Uso del móvil y aplicaciones musicales para registrar, analizar y mejorar la interpretación.</li>\n<li>Competencia musical: Desarrollo del control técnico, expresivo y postural en la interpretación pianística.</li>\n<li>Competencia de aprendizaje autónomo: Capacidad de autoevaluación, reflexión crítica y mejora progresiva de la interpretación.</li>\n<li>Competencia de comunicación: Capacidad para expresar ideas y reflexiones sobre la propia interpretación y el proceso de aprendizaje.</li>\n<li>Competencia social y ciudadana: Responsabilidad en el uso de la tecnología y respeto por los derechos de autor.</li>\n</ul>\n<p><strong>OBSERVACIONES Y RECOMENDACIONES PARA EL PROFESORADO</strong><br /></p>\n<ul>\n<li>Se recomienda que el alumnado realice varias grabaciones para observar progresos y comparar interpretaciones.</li>\n<li>Se sugiere fomentar retroalimentación entre pares y autoevaluación guiada para que el alumnado desarrolle habilidades críticas.</li>\n<li>Adaptar los tiempos de las sesiones según el nivel de los estudiantes o la extensión de las obras a grabar.</li>\n<li>Supervisar el uso responsable del móvil y garantizar que se respeten los derechos de autor de partituras o acompañamientos musicales.</li>\n<li>Proporcionar pautas claras sobre cómo analizar la postura, técnica y musicalidad durante las autoevaluaciones.</li>\n<li>Los docentes pueden complementar la guía con ejemplos de grabaciones, rúbricas o enlaces a tutoriales de apps recomendadas para la actividad.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnerue0x-f0vea79n0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nodo final de créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnerue0x-f0vea79n0</odePageId>
+      <odeBlockId>block-1774721742432-e0es349hr</odeBlockId>
+      <blockName>Autoría, descripción del recurso y licencia de uso</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0x-f0vea79n0</odePageId>
+          <odeBlockId>block-1774721742432-e0es349hr</odeBlockId>
+          <odeIdeviceId>idevice-1774721742429-qhhglt01d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>AUTORÍA</strong><br />Marina Martínez Vera</p>
+<p><strong>DESCRIPCIÓN DEL RECURSO</strong> <br />Este recurso educativo ha sido diseñado como una Situación de Aprendizaje dirigida al alumnado de 1º de Enseñanzas Profesionales de la especialidad de Piano.</p>
+<p>El proyecto se centra en el uso del dispositivo móvil como herramienta para la mejora de la interpretación pianística, promoviendo la autoevaluación y la reflexión crítica a través de la grabación en vídeo de las propias interpretaciones. Asimismo, fomenta el desarrollo de la competencia digital del alumnado, la autonomía en el aprendizaje y la mejora progresiva del rendimiento musical.</p>
+<p><strong>LICENCIA DE USO</strong><br />Este recurso se comparte bajo licencia<br />Creative Commons CC BY-NC-SA 4.0</p>
+<p>Se permite su uso, adaptación y difusión siempre que se reconozca la autoría, no se utilice con fines comerciales y se comparta bajo la misma licencia.<a href="https://drive.google.com/file/d/1G13zDZdAdnYHGiJcAUr6gQHbVSWIdc3_/view?usp=sharing" title=""></a><br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774721742429-qhhglt01d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>AUTORÍA</strong><br />Marina Martínez Vera</p>\n<p><strong>DESCRIPCIÓN DEL RECURSO</strong> <br />Este recurso educativo ha sido diseñado como una Situación de Aprendizaje dirigida al alumnado de 1º de Enseñanzas Profesionales de la especialidad de Piano.</p>\n<p>El proyecto se centra en el uso del dispositivo móvil como herramienta para la mejora de la interpretación pianística, promoviendo la autoevaluación y la reflexión crítica a través de la grabación en vídeo de las propias interpretaciones. Asimismo, fomenta el desarrollo de la competencia digital del alumnado, la autonomía en el aprendizaje y la mejora progresiva del rendimiento musical.</p>\n<p><strong>LICENCIA DE USO</strong><br />Este recurso se comparte bajo licencia<br />Creative Commons CC BY-NC-SA 4.0</p>\n<p>Se permite su uso, adaptación y difusión siempre que se reconozca la autoría, no se utilice con fines comerciales y se comparta bajo la misma licencia.<a href=\"https://drive.google.com/file/d/1G13zDZdAdnYHGiJcAUr6gQHbVSWIdc3_/view?usp=sharing\" title=\"\"></a><br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnerue0x-f0vea79n0</odePageId>
+      <odeBlockId>block-1774890946462-6vp83x576</odeBlockId>
+      <blockName>Información general sobre este recurso educativo</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnerue0x-f0vea79n0</odePageId>
+          <odeBlockId>block-1774890946462-6vp83x576</odeBlockId>
+          <odeIdeviceId>idevice-1774890946458-2htbgm3f3</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Mi práctica pianística consciente</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Unidad didáctica para 1º de Enseñanzas Profesionales de Piano, donde el alumnado mejora la interpretación grabándose con el móvil, fomentando la autoevaluación y la competencia digital.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Marina Martínez Vera</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
